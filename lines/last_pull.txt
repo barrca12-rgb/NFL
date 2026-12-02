@@ -1,5 +1,5 @@
-2026-11-30 19:09 UTC  keys set: theoddsapi, sgo
-theoddsapi: ok (BetMGM 15, DraftKings 15, FanDuel 15)
+2026-12-02 02:27 UTC  keys set: theoddsapi, sgo
+theoddsapi: ok (BetMGM 14, DraftKings 29, FanDuel 29)
 sgo: FAILED HTTP Error 403: Forbidden {"success":false,"error":"Inactive API key"}
-theoddsapi credits used 3, remaining 419
--> odds_live_2026-11-30_1909.csv
+theoddsapi credits used 3, remaining 497
+-> odds_live_2026-12-02_0227.csv
