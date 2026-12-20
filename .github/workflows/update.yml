@@ -35,6 +35,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    # A failed run is not reported as failed, so GitHub sends no "run failed" email (Chad, Dec 20: stop the emails).
+    # The job itself still shows red in the Actions tab, and the next scheduled run retries.
+    continue-on-error: true
     timeout-minutes: 45
     environment:
       name: github-pages
